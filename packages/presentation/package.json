@@ -1,0 +1,10 @@
+{
+  "name": "@aitrainer/web-presentation",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Presenta la información del entrenamiento, recoge las acciones de la persona y comunica el resultado.",
+  "dependencies": {
+    "@aitrainer/web-application": "workspace:*"
+  }
+}

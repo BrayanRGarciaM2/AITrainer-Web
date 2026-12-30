@@ -1,0 +1,11 @@
+{
+  "name": "@aitrainer/web-application",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Coordina las acciones de cada historia, solicita decisiones al dominio y gestiona los recursos locales necesarios.",
+  "dependencies": {
+    "@aitrainer/web-domain": "workspace:*",
+    "@aitrainer/web-local": "workspace:*"
+  }
+}

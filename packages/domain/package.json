@@ -1,0 +1,8 @@
+{
+  "name": "@aitrainer/web-domain",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Determina las reglas del ciclo, las sesiones, el tiempo, el progreso, el intercambio de datos y la preparación muscular.",
+  "dependencies": {}
+}

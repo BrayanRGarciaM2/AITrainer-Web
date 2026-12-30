@@ -1,0 +1,22 @@
+{
+  "name": "@aitrainer/web",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "React · TypeScript · AITrainer-Web",
+  "engines": {
+    "node": ">=24.12.0"
+  },
+  "scripts": {
+    "check": "tsc && node e2e/verify.ts",
+    "test:e2e": "node --test e2e/scenarios.test.ts"
+  },
+  "devDependencies": {
+    "@cucumber/gherkin": "^36.0.0",
+    "@cucumber/messages": "^31.0.0",
+    "typescript": "~5.9.3",
+    "@types/node": "^24.0.0",
+    "playwright": "^1.56.1"
+  },
+  "packageManager": "pnpm@11.25.0"
+}

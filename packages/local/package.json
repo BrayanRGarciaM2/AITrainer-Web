@@ -1,0 +1,8 @@
+{
+  "name": "@aitrainer/web-local",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Proporciona almacenamiento, acceso a archivos, capacidades del dispositivo y datos del atlas corporal.",
+  "dependencies": {}
+}
